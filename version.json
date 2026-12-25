@@ -1,6 +1,6 @@
 {
- "versionCode": 5,
- "versionName": "1.4",
- "notes": "修檢查更新被快取擋住、無障礙被關掉時開 App 會帶你去開",
+ "versionCode": 6,
+ "versionName": "1.5",
+ "notes": "拖曳圖示改良，整理桌面用",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
