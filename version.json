@@ -1,6 +1,6 @@
 {
- "versionCode": 7,
- "versionName": "1.6",
- "notes": "截圖壓小、等畫面出現、剪貼簿、電量",
+ "versionCode": 8,
+ "versionName": "1.7",
+ "notes": "按住拖曳改良",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
