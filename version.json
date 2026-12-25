@@ -1,6 +1,6 @@
 {
- "versionCode": 13,
- "versionName": "3.0",
- "notes": "Shizuku 快速拖拉、通知讀取、整包任務",
+ "versionCode": 14,
+ "versionName": "3.1",
+ "notes": "修 Shizuku 偵測",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
