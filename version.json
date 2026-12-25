@@ -1,6 +1,6 @@
 {
- "versionCode": 11,
- "versionName": "2.0",
- "notes": "滑動再加速",
+ "versionCode": 12,
+ "versionName": "2.1",
+ "notes": "分段拖曳",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
