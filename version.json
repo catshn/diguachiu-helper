@@ -1,6 +1,6 @@
 {
- "versionCode": 9,
- "versionName": "1.8",
- "notes": "快速拖曳",
+ "versionCode": 10,
+ "versionName": "1.9",
+ "notes": "按住一秒快速滑",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
