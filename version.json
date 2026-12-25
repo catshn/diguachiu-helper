@@ -1,6 +1,6 @@
 {
- "versionCode": 6,
- "versionName": "1.5",
- "notes": "拖曳圖示改良，整理桌面用",
+ "versionCode": 7,
+ "versionName": "1.6",
+ "notes": "截圖壓小、等畫面出現、剪貼簿、電量",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
