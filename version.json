@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "Random Dice 2 棋盤本地辨識：diceBoard 看棋盤、diceAuto 整包本地跑（合成/召喚/狩獵/加速/超越，不傳截圖）、diceStop 停止。幾何預設為估計值，先 diceBoard 校準。", "versionCode": 35, "versionName": "3.22"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "diceAuto 修復：合成後本地驗證（空格變多才算成功）、失敗的配對進黑名單自動換下一對、分組收緊（門檻 18→12、同色同星才同組）、星數讀不到不合成。回報新增 mergeAttempts/mergeFailures/blacklistedPairs。", "versionCode": 36, "versionName": "3.23"}
