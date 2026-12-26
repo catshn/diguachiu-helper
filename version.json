@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "介面簡化：主畫面只留必要按鈕，其餘收進「更多設定」；配對改成按「開始配對」先去無線偵錯，到配對碼畫面通知才跳出來輸碼（不用先跳通知再去找畫面）。含 v3.9 連線憑證修復。", "versionCode": 23, "versionName": "3.10"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "不用 Shizuku 也能精準拖拉：ADB shell 以 app_process 啟動注入程序（shell 身分直接 injectInputEvent，多段速度/固定步距同 Shizuku 路徑）。fastDrag2 在 Shizuku 不可用時自動改走 adb-inject，失敗才退回 shell input。新增 adbInjectStatus 檢查指令。", "versionCode": 24, "versionName": "3.11"}
