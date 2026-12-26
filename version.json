@@ -1,6 +1,1 @@
-{
- "versionCode": 21,
- "versionName": "3.8",
- "notes": "修復 ADB 配對 BAD_DECRYPT：SPAKE2 群組階 L 常數少了位數，改正確值並加自測守衛；配對失敗狀態不再卡在配對中",
- "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
-}
+{"apkUrl":"https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64","notes":"修復 ADB 配對成功但連線失敗（TLSV1_ALERT_CERTIFICATE_REQUIRED）：改自訂 KeyManager 強制出示自簽憑證，平台 KeyManager 會依 adbd 的 issuer 清單把自簽憑證過濾掉","versionCode":22,"versionName":"3.9"}
