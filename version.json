@@ -1,6 +1,6 @@
 {
- "versionCode": 18,
- "versionName": "3.5",
- "notes": "修正大結果分段：改以 UTF-8 位元組預算切段，getNotifications 等大結果不再掉段；每段 POST 失敗自動重試",
+ "versionCode": 19,
+ "versionName": "3.6",
+ "notes": "不用 Shizuku：小助手自己用無線偵錯配對（SPAKE2）+ ADB shell 快速拖拉；配對一次，重開機後開無線偵錯即可",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
