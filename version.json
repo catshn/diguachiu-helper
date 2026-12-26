@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "OCR 更快更準：門檻預設 0.78、tap 硬性要求 score>=0.78 防誤判；沒給 region 自動窄帶搜尋（bottom→center→top）早退，大區域自動切塊逐塊搜；新增 zone 參數 bottom/dialog/top/full。", "versionCode": 30, "versionName": "3.17"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "bottom zone 只搜底部15%，tile 壓到300px，OCR 更快。", "versionCode": 31, "versionName": "3.18"}
