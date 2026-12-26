@@ -1,6 +1,6 @@
 {
- "versionCode": 17,
- "versionName": "3.4",
- "notes": "直連 WebSocket 通道（選填，需自架伺服器）+ ADB 自啟動搜尋（開發中）",
+ "versionCode": 18,
+ "versionName": "3.5",
+ "notes": "修正大結果分段：改以 UTF-8 位元組預算切段，getNotifications 等大結果不再掉段；每段 POST 失敗自動重試",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
