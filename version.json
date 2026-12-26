@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "OCR 預熱（字形/遮罩快取+背景預熱）、OCR 高分命中自動快取模板、ping 回版本。", "versionCode": 32, "versionName": "3.19"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "流程整包下放手機本地（macro/flow + tapLabel/waitLabel 模板優先）、OCR 防假命中驗證（逐字/背景/外圈）、截圖失敗自動重試。", "versionCode": 33, "versionName": "3.20"}
