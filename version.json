@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "失敗自動附小截圖、喚醒螢幕（wakeScreen/wakeFirst，不繞密碼指紋）、手機重開機自動啟動、deviceStatus 健康狀態；電腦直連開機啟動預設 ngrok 安靜模式。", "versionCode": 34, "versionName": "3.21"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "Random Dice 2 棋盤本地辨識：diceBoard 看棋盤、diceAuto 整包本地跑（合成/召喚/狩獵/加速/超越，不傳截圖）、diceStop 停止。幾何預設為估計值，先 diceBoard 校準。", "versionCode": 35, "versionName": "3.22"}
