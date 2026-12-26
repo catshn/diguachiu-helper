@@ -1,6 +1,6 @@
 {
- "versionCode": 19,
- "versionName": "3.6",
- "notes": "不用 Shizuku：小助手自己用無線偵錯配對（SPAKE2）+ ADB shell 快速拖拉；配對一次，重開機後開無線偵錯即可",
+ "versionCode": 20,
+ "versionName": "3.7",
+ "notes": "ADB 配對改通知輸碼（像 Shizuku）：按「用通知配對」跳通知，在配對碼畫面下拉通知欄輸入 6 位碼，不用切窗",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
