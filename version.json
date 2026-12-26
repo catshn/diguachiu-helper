@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "配對金鑰旁新增刷新小按鈕（兩箭頭圈圖示，按了先確認才重新產生）；介面文字地瓜球改為 Muse（App 名稱 Muse 小助手）；完整移除 Shizuku（授權按鈕、provider、函式庫與 shizukuStatus 指令），拖拉一律走 ADB 精準注入、失敗退回 shell input。", "versionCode": 25, "versionName": "3.12"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "修截圖逾時卡住：截圖預設縮小 420px/q45 並自動壓到 90KB 以下、大結果直連也分段傳、指令逾時放棄不卡服務、ping 走快速通道不排隊、送出卡住 10 秒自動斷開退回 ntfy；直連訂閱 ack（伺服器確認才顯示已連線，舊伺服器相容）。", "versionCode": 26, "versionName": "3.13"}
