@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "修截圖逾時卡住：截圖預設縮小 420px/q45 並自動壓到 90KB 以下、大結果直連也分段傳、指令逾時放棄不卡服務、ping 走快速通道不排隊、送出卡住 10 秒自動斷開退回 ntfy；直連訂閱 ack（伺服器確認才顯示已連線，舊伺服器相容）。", "versionCode": 26, "versionName": "3.13"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "速度優化：截圖預設再縮小 320px/q35、上限 45KB，可 crop 區域截圖；新增 screenState 一次回傳畫面文字+小截圖、座標快取 rememberTap/tapCached（clickText 自動記座標）；Muse 端常駐連線 daemon 且不再等訂閱 ack（舊伺服器每指令省約 2 秒）。", "versionCode": 27, "versionName": "3.14"}
