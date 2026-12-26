@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "更快更好更準：本地 OCR（ocr 讀數字/英文、findTextOcr/tapTextOcr/waitTextOcr 找中文按鈕標籤，手機本地判斷不用傳截圖）；模板多尺度 autoScale（雙線性縮放、金字塔預搜、尺度精修、平行比對）；自動重連（網路變化立刻重連、心跳看門狗清殭屍連線、退避加抖動上限 30 秒）。", "versionCode": 29, "versionName": "3.16"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "OCR 更快更準：門檻預設 0.78、tap 硬性要求 score>=0.78 防誤判；沒給 region 自動窄帶搜尋（bottom→center→top）早退，大區域自動切塊逐塊搜；新增 zone 參數 bottom/dialog/top/full。", "versionCode": 30, "versionName": "3.17"}
