@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "修操控視覺回饋看不到：漣漪改大改久（洋紅＋白邊、十字準星、停留約2.4秒，前半不淡出），overlay 預先常駐掛載不再跟點按搶時間，移除 FLAG_SECURE 讓截圖也看得到；ping 新增 overlayAttached/overlayMarksDrawn/overlayLastError 診斷，overlay{test:true} 可顯示中央測試標記。", "versionCode": 40, "versionName": "3.27"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "操控標記改簡潔：一顆半透明小點（洋紅小圓點＋淡白邊，約1.2秒），拿掉十字準星、擴散圈、軌跡線、目標框與標籤文字；滑動在終點顯示小點、目標在中心顯示小點。overlay{test:true} 改為中央小點。", "versionCode": 41, "versionName": "3.28"}
