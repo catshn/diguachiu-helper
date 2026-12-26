@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "流程整包下放手機本地（macro/flow + tapLabel/waitLabel 模板優先）、OCR 防假命中驗證（逐字/背景/外圈）、截圖失敗自動重試。", "versionCode": 33, "versionName": "3.20"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "失敗自動附小截圖、喚醒螢幕（wakeScreen/wakeFirst，不繞密碼指紋）、手機重開機自動啟動、deviceStatus 健康狀態；電腦直連開機啟動預設 ngrok 安靜模式。", "versionCode": 34, "versionName": "3.21"}
