@@ -1,1 +1,1 @@
-{"apkUrl":"https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64","notes":"修復 ADB 配對成功但連線失敗（TLSV1_ALERT_CERTIFICATE_REQUIRED）：改自訂 KeyManager 強制出示自簽憑證，平台 KeyManager 會依 adbd 的 issuer 清單把自簽憑證過濾掉","versionCode":22,"versionName":"3.9"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "介面簡化：主畫面只留必要按鈕，其餘收進「更多設定」；配對改成按「開始配對」先去無線偵錯，到配對碼畫面通知才跳出來輸碼（不用先跳通知再去找畫面）。含 v3.9 連線憑證修復。", "versionCode": 23, "versionName": "3.10"}
