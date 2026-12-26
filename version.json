@@ -1,6 +1,6 @@
 {
- "versionCode": 16,
- "versionName": "3.3",
- "notes": "修正拖拉抖動：固定步距平滑移動",
+ "versionCode": 17,
+ "versionName": "3.4",
+ "notes": "直連 WebSocket 通道（選填，需自架伺服器）+ ADB 自啟動搜尋（開發中）",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
