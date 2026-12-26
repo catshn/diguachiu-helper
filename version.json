@@ -1,6 +1,6 @@
 {
- "versionCode": 15,
- "versionName": "3.2",
- "notes": "多段速度拖拉：fast/folder/precise 模式，hold/move/hover 可調",
+ "versionCode": 16,
+ "versionName": "3.3",
+ "notes": "修正拖拉抖動：固定步距平滑移動",
  "apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64"
 }
