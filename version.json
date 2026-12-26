@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "移除 Random Dice 2 遊戲自動化（diceBoard/diceAuto/diceStop），只保留基礎優化：直連、macro、模板/OCR 本地判斷、失敗截圖、喚醒螢幕、開機自動啟動。", "versionCode": 37, "versionName": "3.24"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "底層全面優化：Muse 端 AES 快約 18 倍、結果 gzip 壓縮（caps 協商）、截圖單幀傳輸、指令佇列分流、截圖編碼與連線保活優化。協定相容舊版。", "versionCode": 38, "versionName": "3.25"}
