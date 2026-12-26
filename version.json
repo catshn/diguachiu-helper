@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "底層全面優化：Muse 端 AES 快約 18 倍、結果 gzip 壓縮（caps 協商）、截圖單幀傳輸、指令佇列分流、截圖編碼與連線保活優化。協定相容舊版。", "versionCode": 38, "versionName": "3.25"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "意圖捷徑（鬧鐘/計時器/地圖/撥號/網頁/簡訊/郵件/分享/行事曆/設定一鍵）、操控視覺回饋（點按漣漪/滑動軌跡，預設開，overlay 指令可關）、滑桿精準設定（setRange，readScreen 附 rng）、真輸入法打字（typeText/key，Android 13+ 無障礙輸入連線，不換鍵盤）。", "versionCode": 39, "versionName": "3.26"}
