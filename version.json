@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "操控標記改簡潔：一顆半透明小點（洋紅小圓點＋淡白邊，約1.2秒），拿掉十字準星、擴散圈、軌跡線、目標框與標籤文字；滑動在終點顯示小點、目標在中心顯示小點。overlay{test:true} 改為中央小點。", "versionCode": 41, "versionName": "3.28"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "配合延長解鎖（連家裡Wi-Fi保持解鎖）：喚醒螢幕時會請系統解除鎖定，在信任範圍內不用密碼就能直接進桌面操作；超過4小時沒用或重開機仍需先解鎖一次。wakeScreen 回報 dismissResult。", "versionCode": 42, "versionName": "3.29"}
