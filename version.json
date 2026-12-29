@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "配合延長解鎖（連家裡Wi-Fi保持解鎖）：喚醒螢幕時會請系統解除鎖定，在信任範圍內不用密碼就能直接進桌面操作；超過4小時沒用或重開機仍需先解鎖一次。wakeScreen 回報 dismissResult。", "versionCode": 42, "versionName": "3.29"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "新增延長解鎖到期估計：記錄螢幕開關與解鎖時間，ping/deviceStatus 回報 idleMs 與 trustWindowRemainingMs，方便在4小時到期前提醒先解鎖一次。", "versionCode": 43, "versionName": "3.30"}
