@@ -1,1 +1,1 @@
-{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "新增延長解鎖到期估計：記錄螢幕開關與解鎖時間，ping/deviceStatus 回報 idleMs 與 trustWindowRemainingMs，方便在4小時到期前提醒先解鎖一次。", "versionCode": 43, "versionName": "3.30"}
+{"apkUrl": "https://raw.githubusercontent.com/catshn/diguachiu-helper/main/app.apk.b64", "notes": "保持解鎖搬進 app：日常行程「保持手機解鎖」開著、閒置超過2.5小時，app自己喚醒動一下重置4小時計時，失敗跳通知提醒解鎖一次。ping新增routineUnlockActive與lastKeepAlive欄位。", "versionCode": 44, "versionName": "3.31"}
